@@ -103,7 +103,7 @@ I build scalable web architectures and ship applied machine learning. Right now 
 | Codeforces | Specialist (1557) |
 | AtCoder | 836 (Top 1100 global) |
 | LeetCode | 2011 |
-| Total | **800+ problems solved, 550 active days** |
+| Total | **1000+ problems solved, 550 active days** |
 
 ---
 
