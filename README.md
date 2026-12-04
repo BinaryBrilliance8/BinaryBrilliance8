@@ -1,39 +1,53 @@
 <div align="center">
 
 <a href="https://github.com/BinaryBrilliance8">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&lines=Syed+Qadeer+Ahmed;Full-Stack+%26+Applied+AI+Engineer;Real-Time+Systems+%7C+ML+Backends;780%2B+Algorithmic+Problems+Solved" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=800&lines=Syed+Qadeer+Ahmed;Software+Development+Engineer;Distributed+Real-Time+Systems+%7C+Applied+AI;LeetCode+Knight+(2011)+%7C+CF+Specialist+(1556)" alt="Typing SVG" />
 </a>
 
-**Full-stack and AI engineer building real-time systems and ML-powered backends in TypeScript and Python.**
+**B.Tech. IT '27 @ KITSW (9.30 CGPA · Batch Rank 1) · SDE Intern · Building low-latency real-time systems and applied AI backends.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7AA2F7?style=for-the-badge&logo=linkedin&logoColor=1a1b27)](https://www.linkedin.com/in/sqasyed/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7AA2F7?style=for-the-badge&logo=linkedin&logoColor=1a1b27)](https://www.linkedin.com/in/syed-qadeer-ahmed/)
 [![Email](https://img.shields.io/badge/Email-9ECE6A?style=for-the-badge&logo=gmail&logoColor=1a1b27)](mailto:sqa270523@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-E0AF68?style=for-the-badge&logo=leetcode&logoColor=1a1b27)](https://leetcode.com/u/BinaryBrilliance8/)
-[![AtCoder](https://img.shields.io/badge/AtCoder-BB9AF7?style=for-the-badge&logo=atcoder&logoColor=1a1b27)](https://atcoder.jp/users/Bin_Brilliance8)
-[![Codeforces](https://img.shields.io/badge/Codeforces-F7768E?style=for-the-badge&logo=codeforces&logoColor=1a1b27)](https://codeforces.com/profile/BinaryBrilliance8)
+[![LeetCode](https://img.shields.io/badge/LeetCode_2011-E0AF68?style=for-the-badge&logo=leetcode&logoColor=1a1b27)](https://leetcode.com/u/BinaryBrilliance/)
+[![CodeChef](https://img.shields.io/badge/CodeChef_1684-FF9E64?style=for-the-badge&logo=codechef&logoColor=1a1b27)](https://www.codechef.com/users/bin_brilliance)
+[![Codeforces](https://img.shields.io/badge/Codeforces_1556-F7768E?style=for-the-badge&logo=codeforces&logoColor=1a1b27)](https://codeforces.com/profile/BinaryBrilliance8)
+[![AtCoder](https://img.shields.io/badge/AtCoder_1251-BB9AF7?style=for-the-badge&logo=atcoder&logoColor=1a1b27)](https://atcoder.jp/users/Bin_Brilliance8)
+[![Codolio](https://img.shields.io/badge/Codolio-7DCFFF?style=for-the-badge&logo=codeigniter&logoColor=1a1b27)](https://codolio.com/profile/BinaryBrilliance8)
 
 </div>
 
 ---
 
-## About Me
+## Featured Systems
 
-> **Engineering high-throughput systems and production-grade AI.**
-
-I build scalable web architectures and ship applied machine learning. Right now I'm optimizing real-time state management, writing strict type-safe data pipelines, and extending a 550-day problem-solving streak.
-
-<br>
-
-| Focus | What I've built | Core tech |
+| Project & Stack | Engineering & Performance Highlights | Code |
 |:---|:---|:---|
-| **Real-Time Full-Stack** | WebSocket collaboration for 50 concurrent users per room. A Turborepo monorepo with 40+ shared TypeScript interfaces, so the stack shares one set of types. | Next.js, Node.js, TypeScript, PostgreSQL |
-| **Applied AI and Vision** | Evaluation pipeline split into isolated FastAPI microservices (parsing, semantic scoring, LLM claim validation). Self-retraining face-recognition classifier with a voice fallback. | FastAPI, spaCy, SentenceTransformers, dlib |
-| **Secure Backends** | Custom RBAC middleware across 25+ endpoints, JWT auth and Zod payload validation in a production healthcare platform. | Node.js, Express, MongoDB |
-| **Algorithmic Rigor** | 1250+ DSA problems solved. Codeforces Specialist (1556), AtCoder Cyan (1266). | C++, Java, Python |
+| **[Real-Time Collaborative Whiteboard](https://github.com/BinaryBrilliance8/Excalidraw-Style-Real-Time-Collaborative-Whiteboard)**<br><sub>`TypeScript` · `Next.js` · `WebSockets` · `PostgreSQL` · `Turborepo`</sub> | Event-driven WebSocket sync supporting **50+ concurrent users/room** via incremental Canvas state deltas. Indexed PostgreSQL snapshotting delivers **<50ms p95 query latency** with zero-data-loss recovery across **40+ shared DTOs**. | [Repo](https://github.com/BinaryBrilliance8/Excalidraw-Style-Real-Time-Collaborative-Whiteboard) |
+| **[AI Resume ATS & Semantic Query Engine](https://github.com/BinaryBrilliance8/AI-Resume-ATS-System)**<br><sub>`Python` · `FastAPI` · `PostgreSQL` · `Groq LLM` · `spaCy` · `SentenceTransformers`</sub> | Decoupled async FastAPI pipeline processing **5MB+ payloads** across **7 REST endpoints** in **<800ms**. Achieves **92% ranking accuracy** using 384-D `all-MiniLM-L6-v2` embeddings, cosine-similarity ranking, and spaCy NER. | [Repo](https://github.com/BinaryBrilliance8/AI-Resume-ATS-System) |
+| **[SnapClass — Biometric Attendance System](https://github.com/BinaryBrilliance8/SnapClass-Ai_Attendance_System)**<br><sub>`Python` · `PostgreSQL` · `dlib` · `Resemblyzer` · `OpenCV`</sub> | Dual-portal biometric verification for **200+ active students** on a normalized **5-table PostgreSQL schema** with in-memory cached `dlib` encodings. **98% capture reliability** with voice-embedding fallback (*Best Project Award*). | [Repo](https://github.com/BinaryBrilliance8/SnapClass-Ai_Attendance_System) |
 
-<br>
+---
 
-**Status:** Actively targeting SDE internships and 2027 new-grad roles.
+## Experience
+
+**Software Development Engineer Intern** · *Blackbucks Education Pvt. Ltd.* · `May 2026 – Jul 2026` · [Certificate](https://drive.google.com/file/d/1YCTJ-v3SCWUBVmkgFTkMXTHglw_J8S7p/view?usp=sharing)
+
+- Engineered multi-tiered REST APIs (`Node.js`, `Express`, `MongoDB`, `React`) for a healthcare platform handling **5,000+ daily patient records**, optimizing indexed document query paths and centralized state synchronization.
+- Secured **25+ production endpoints** against unauthorized access and privilege escalation with modular Role-Based Access Control (RBAC) middleware and stateless JWT authentication across admin, doctor, and patient roles.
+- Eliminated runtime payload exceptions across an **8-week** Agile production cycle via strict **Zod** schema validation, idempotent request handling, and structured API gateway error recovery.
+
+---
+
+## Competitive Programming
+
+| Platform | Rating / Tier | Notable Global Contest Ranks |
+|:---|:---|:---|
+| **[LeetCode](https://leetcode.com/u/BinaryBrilliance/)** | **Knight (2011 · Top 2.4%)** | **Global Rank 55** (Weekly 525, 4/4 in 22m) · **Rank 102** (Weekly 523) · **4 consecutive Weekly Top-500 finishes** |
+| **[CodeChef](https://www.codechef.com/users/bin_brilliance)** | **3-Star (1684)** | **Global Rank 96** (Starters 260) · **Global Rank 380** (Starters 262) |
+| **[Codeforces](https://codeforces.com/profile/BinaryBrilliance8)** | **Specialist (1556)** | **Global Rank 374** (Round 1131, Div. 3) · **Rank 403** (Round 1122) |
+| **[AtCoder](https://atcoder.jp/users/Bin_Brilliance8)** | **Cyan (1251)** | **Global Rank 296** (ABC 480) |
+
+> **Consistency:** **1,000+ algorithmic problems solved** across **550+ active days** · Tracked on [Codolio](https://codolio.com/profile/BinaryBrilliance8).
 
 ---
 
@@ -41,6 +55,7 @@ I build scalable web architectures and ship applied machine learning. Right now 
 
 **Languages**<br>
 ![C++](https://img.shields.io/badge/C++-1a1b27?style=flat-square&logo=cplusplus&logoColor=7AA2F7)
+![C](https://img.shields.io/badge/C-1a1b27?style=flat-square&logo=c&logoColor=7AA2F7)
 ![Java](https://img.shields.io/badge/Java-1a1b27?style=flat-square&logo=openjdk&logoColor=7AA2F7)
 ![Python](https://img.shields.io/badge/Python-1a1b27?style=flat-square&logo=python&logoColor=7AA2F7)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=flat-square&logo=typescript&logoColor=7AA2F7)
@@ -48,7 +63,7 @@ I build scalable web architectures and ship applied machine learning. Right now 
 ![SQL](https://img.shields.io/badge/SQL-1a1b27?style=flat-square&logo=postgresql&logoColor=7AA2F7)
 ![Bash](https://img.shields.io/badge/Bash-1a1b27?style=flat-square&logo=gnubash&logoColor=7AA2F7)
 
-**Backend and Frontend**<br>
+**Backend, Frontend & Real-Time**<br>
 ![Node.js](https://img.shields.io/badge/Node.js-1a1b27?style=flat-square&logo=nodedotjs&logoColor=9ECE6A)
 ![Express](https://img.shields.io/badge/Express-1a1b27?style=flat-square&logo=express&logoColor=9ECE6A)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1a1b27?style=flat-square&logo=fastapi&logoColor=9ECE6A)
@@ -57,53 +72,31 @@ I build scalable web architectures and ship applied machine learning. Right now 
 ![Next.js](https://img.shields.io/badge/Next.js-1a1b27?style=flat-square&logo=nextdotjs&logoColor=9ECE6A)
 ![WebSockets](https://img.shields.io/badge/WebSockets-1a1b27?style=flat-square&logo=socketdotio&logoColor=9ECE6A)
 
-**Data and DevOps**<br>
+**Databases, Cloud & DevOps**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1b27?style=flat-square&logo=postgresql&logoColor=E0AF68)
 ![MongoDB](https://img.shields.io/badge/MongoDB-1a1b27?style=flat-square&logo=mongodb&logoColor=E0AF68)
 ![Redis](https://img.shields.io/badge/Redis-1a1b27?style=flat-square&logo=redis&logoColor=E0AF68)
 ![Supabase](https://img.shields.io/badge/Supabase-1a1b27?style=flat-square&logo=supabase&logoColor=E0AF68)
 ![Docker](https://img.shields.io/badge/Docker-1a1b27?style=flat-square&logo=docker&logoColor=E0AF68)
-![AWS](https://img.shields.io/badge/AWS-1a1b27?style=flat-square&logo=amazonwebservices&logoColor=E0AF68)
+![AWS](https://img.shields.io/badge/AWS_ECS/ECR/RDS-1a1b27?style=flat-square&logo=amazonwebservices&logoColor=E0AF68)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a1b27?style=flat-square&logo=githubactions&logoColor=E0AF68)
+![Turborepo](https://img.shields.io/badge/Turborepo-1a1b27?style=flat-square&logo=turborepo&logoColor=E0AF68)
 
-**AI and Architecture**<br>
+**Applied AI & Systems Architecture**<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-1a1b27?style=flat-square&logo=pytorch&logoColor=BB9AF7)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-1a1b27?style=flat-square&logo=huggingface&logoColor=BB9AF7)
-![LangChain](https://img.shields.io/badge/LangChain-1a1b27?style=flat-square&logo=langchain&logoColor=BB9AF7)
+![SentenceTransformers](https://img.shields.io/badge/SentenceTransformers-1a1b27?style=flat-square&logoColor=BB9AF7)
 ![spaCy](https://img.shields.io/badge/spaCy-1a1b27?style=flat-square&logo=spacy&logoColor=BB9AF7)
-![RAG](https://img.shields.io/badge/RAG-1a1b27?style=flat-square)
-![System Design](https://img.shields.io/badge/System_Design_HLD/LLD-1a1b27?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG_&_Agentic_Workflows-1a1b27?style=flat-square)
+![System Design](https://img.shields.io/badge/Distributed_Systems_(HLD/LLD)-1a1b27?style=flat-square)
 
 ---
 
-## Projects
+## Credentials & Leadership
 
-| Project and Stack | Implementation and Impact | Links |
-|:---|:---|:---|
-| **[AI Resume ATS Platform](https://github.com/BinaryBrilliance8/AI-Resume-ATS-System)**<br><sub>*Python, FastAPI, Supabase, Groq LLM, spaCy, SentenceTransformers*</sub> | 7 REST endpoints processing 5MB documents in **under 800ms**. **92% semantic matching accuracy** from 384-dim MiniLM embeddings, cosine-similarity ranking and structured JD parsing. | [Repo](https://github.com/BinaryBrilliance8/AI-Resume-ATS-System) <!-- add: · [Live](URL) --> |
-| **[SnapClass: AI Attendance](https://github.com/BinaryBrilliance8/SnapClass-Ai_Attendance_System)**<br><sub>*Python, dlib, Resemblyzer, Supabase*</sub> | Dual-portal system for **200+ students** on a 5-table relational schema. **98% capture reliability** from 3 enrollment paths and a voice-recognition fallback. Won *Best Project*. | [Repo](https://github.com/BinaryBrilliance8/SnapClass-Ai_Attendance_System) <!-- add: · [Live](URL) --> |
-| **[Real-Time Whiteboard](https://github.com/BinaryBrilliance8/Excalidraw-Style-Real-Time-Collaborative-Whiteboard)**<br><sub>*Next.js, TypeScript, WebSockets, Canvas API, Turborepo, PostgreSQL*</sub> | **50 concurrent users per room** over optimized WebSocket pipelines. Session snapshots restored with **under 50ms** query latency. **40+ shared interfaces** across a strict monorepo. | [Repo](https://github.com/BinaryBrilliance8/Excalidraw-Style-Real-Time-Collaborative-Whiteboard) <!-- add: · [Live](URL) --> |
-
----
-
-## Experience
-
-**MERN Stack Engineer Intern** · *Blackbucks Education* · `May 2026 to Jul 2026`
-
-- Built core backend infrastructure for **Prescripto**, a MERN healthcare platform, centralizing React state management and REST APIs for **5,000+ daily patient records**.
-- Secured **25+ API endpoints** with custom Role-Based Access Control middleware for strict patient and admin authorization.
-- Hardened reliability over an 8-week production lifecycle with JWT authentication and Zod payload validation.
-
----
-
-## Competitive Programming
-
-| Platform | Rating / Rank |
-|:---|:---|
-| Codeforces | Specialist (1557) |
-| AtCoder | 836 (Top 1100 global) |
-| LeetCode | 2011 |
-| Total | **1000+ problems solved, 550 active days** |
+- **Academic Standing:** Ranked **1st in the 2027 IT Batch** at KITSW (**9.30/10.0 CGPA** · 9.8 SGPA in IV Sem · 9.6 SGPA in VI Sem); verified **[HarvardX CS50x & CS50AI](https://drive.google.com/drive/folders/1PRuR5cP9Lfri0etSg6L-p3t67krs0BEA?usp=sharing)**.
+- **Student Coordinator, Training & Placement Cell (KITSW):** Mentored **150+ peers** through **25+ mock technical interviews** covering DSA complexity analysis, OOD, and low-level system design.
+- **Core Member, Technical Club (KITSW):** Directed hands-on workshops for **80+ students** on full-stack distributed architecture, DSA, and RAG workflows.
 
 ---
 
@@ -111,50 +104,11 @@ I build scalable web architectures and ship applied machine learning. Right now 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.shion.dev/api?username=BinaryBrilliance8&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=BinaryBrilliance8&layout=compact&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="175" src="https://github-readme-stats.shion.dev/api?username=BinaryBrilliance8&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=BinaryBrilliance8&layout=compact&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=BinaryBrilliance8&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
 </div>
-
----
-
-## Latest Engineering Logs
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<!--
-AUTO-POPULATE WITH blog-post-workflow:
-1. Publish on Dev.to or Medium.
-2. Create .github/workflows/blog-post-workflow.yml in this repo:
-
-name: Latest blog posts
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-permissions:
-  contents: write
-jobs:
-  update-readme:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: gautamkrishnar/blog-post-workflow@v1
-        with:
-          feed_list: "https://dev.to/feed/YOUR_DEVTO_USERNAME"
-          max_post_count: 5
-
-3. Once you have posts, the action fills the section between the markers above.
-   Until then, delete this whole section so it doesn't render empty.
--->
-
----
-
-## Leadership
-
-- **Core Member, Technical Club (KITSW):** Run seminars on Generative AI and agentic workflows (LLM fundamentals, RAG, AI system design). Led hands-on workshops on full-stack architecture and DSA for **80+ junior students**.
-- **Student Coordinator, Training & Placement Cell:** Mentored **150+ peers** through **25+ mock technical interviews** with code-level feedback on DSA and system design.
