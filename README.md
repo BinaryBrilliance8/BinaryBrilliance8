@@ -1,172 +1,446 @@
-<!-- SQA / ENGINEERING PORTFOLIO v3. Keep the existing assets/ directory. Live telemetry is provided by GitHub Insights; skill icons are provided by Skill Icons. -->
+
+<!--
+  SYED QADEER AHMED | ENGINEERING PORTFOLIO
+  Software Engineering · Systems · Algorithms · Applied AI
+  Preserve the existing assets/ directory.
+-->
+
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Syed Qadeer Ahmed · Software engineering, real-time systems, applied AI · KITSW 2027 · Rank 1 · 9.30 CGPA · 1,000+ problems · 550+ active days" src="assets/hero-dark.svg" width="100%">
+  <img src="assets/hero-dark.svg" alt="Syed Qadeer Ahmed — Software Engineering, Systems and Algorithms" width="100%">
 </picture>
 
-[LinkedIn](https://www.linkedin.com/in/syed-qadeer-ahmed/) &nbsp;·&nbsp; [Email](mailto:sqa270523@gmail.com) &nbsp;·&nbsp; [Codolio](https://codolio.com/profile/BinaryBrilliance8) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/BinaryBrilliance/) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/BinaryBrilliance8) &nbsp;·&nbsp; [AtCoder](https://atcoder.jp/users/Bin_Brilliance8) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/bin_brilliance)
+### Software Engineering · Systems · Algorithms · Applied AI
 
-**Software engineering · Real-time systems · Applied AI**
+**B.Tech. Information Technology, 2027 · 9.30/10 CGPA · Semester Rank 1**
 
-B.Tech. IT ’27 · KITSW · **Batch rank 1** · **9.30/10 CGPA**
+I build software at the intersection of algorithms, backend engineering,
+real-time systems, and applied machine learning.
 
-Open to SDE internships and 2027 new-grad roles.
+My interests include system architecture, efficient computation,
+state synchronization, and engineering reliable software.
 
-[Systems](#01--systems-ive-built) · [Experience](#02--industry-experience) · [Competitive programming](#03--competitive-programming) · [Telemetry](#04--developer-telemetry) · [Toolkit](#05--engineering-toolkit) · [Beyond code](#06--beyond-code)
+**LeetCode Knight · Global Rank 55 · 1,000+ Algorithmic Problems**
+
+[LinkedIn](https://www.linkedin.com/in/syed-qadeer-ahmed/)
+&nbsp;·&nbsp;
+[Email](mailto:sqa270523@gmail.com)
+&nbsp;·&nbsp;
+[LeetCode](https://leetcode.com/u/BinaryBrilliance/)
+&nbsp;·&nbsp;
+[Codeforces](https://codeforces.com/profile/BinaryBrilliance8)
+&nbsp;·&nbsp;
+[Codolio](https://codolio.com/profile/BinaryBrilliance8)
+
+**Open to Software Engineering Internships & 2027 New Graduate Opportunities**
+
+[Experience](#01--engineering-experience) ·
+[Projects](#02--selected-engineering-projects) ·
+[Algorithms](#03--competitive-programming) ·
+[Technical Skills](#04--technical-expertise) ·
+[Education](#05--education--leadership) ·
+[Activity](#06--engineering-activity)
 
 </div>
 
-## 01 / Systems I've built
+---
 
-I like the intersection of algorithms and systems: keeping shared state consistent, enforcing API contracts, and turning machine-learning models into usable software. These are three systems that put those ideas into practice.
+## 01 / Engineering Experience
 
-### [Real-Time Collaborative Whiteboard ↗](https://github.com/BinaryBrilliance8/Excalidraw-Style-Real-Time-Collaborative-Whiteboard)
+### Blackbucks Education — Software Development Engineer Intern
+
+**May 2026 – July 2026**  
+Backend Engineering · Full-Stack Development · Application Security
+
+Contributed to the development of **Prescripto**, a healthcare
+platform designed to support patient, physician, and administrative
+workflows.
+
+- Developed REST APIs and integrated application state across
+  clinical workflows for a platform reported to handle
+  **5,000+ daily patient records**.
+
+- Secured **25+ API endpoints** through reusable role-based access
+  control (RBAC) middleware and JWT-based authentication,
+  enforcing authorization boundaries between user roles.
+
+- Implemented Zod-based request validation to enforce API contracts
+  and reject malformed payloads before downstream processing.
+
+- Worked across backend services, database operations, frontend
+  integration, and application development throughout an
+  eight-week engineering cycle.
+
+**Technology:** `TypeScript / JavaScript` · `Node.js` ·
+`Express.js` · `React` · `MongoDB` · `JWT` · `Zod`
+
+[Internship Credential ↗](https://drive.google.com/file/d/1YCTJ-v3SCWUBVmkgFTkMXTHglw_J8S7p/view?usp=sharing)
+
+---
+
+## 02 / Selected Engineering Projects
+
+A selection of projects exploring real-time communication,
+backend architecture, semantic retrieval, and applied machine learning.
+
+### 01 — [Real-Time Collaborative Whiteboard](https://github.com/BinaryBrilliance8/Excalidraw-Style-Real-Time-Collaborative-Whiteboard)
+
+**Real-Time Systems · Event-Driven Architecture · State Synchronization**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whiteboard-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/whiteboard-light.svg">
-  <img alt="Canvas client to WebSocket room server to PostgreSQL snapshots. Reported: 50 concurrent users per room, sub-50 ms snapshot queries, 40+ shared interfaces." src="assets/whiteboard-dark.svg" width="100%">
+  <img src="assets/whiteboard-dark.svg" alt="Real-time collaborative whiteboard architecture" width="100%">
 </picture>
 
-**Engineering problem:** keep multiple clients synchronized while preserving board state across sessions.
+A multi-user collaborative drawing platform with persistent
+workspace state and bidirectional WebSocket communication.
 
-- Separated the web client, HTTP API and WebSocket server in a Turborepo monorepo with shared TypeScript contracts.
-- Implemented room-scoped event delivery, incremental canvas updates and persisted board snapshots for reconnection and recovery.
+**Engineering highlights**
 
-**Reported engineering results:** 50 concurrent users per room · snapshot queries under 50 ms · 40+ shared TypeScript interfaces.
+- Designed a modular architecture separating the web client,
+  HTTP API, and WebSocket server within a Turborepo monorepo.
 
-`TypeScript` · `Next.js` · `Node.js` · `WebSockets` · `PostgreSQL` · `Turborepo`
+- Implemented room-scoped event broadcasting and incremental
+  canvas updates to synchronize shared drawing state across clients.
 
-### [AI Resume ATS & Semantic Analysis Engine ↗](https://github.com/BinaryBrilliance8/AI-Resume-ATS-System)
+- Developed a PostgreSQL persistence layer with indexed queries
+  and board snapshots to support session recovery and reconnection.
+
+- Centralized **40+ shared TypeScript interfaces** to maintain
+  consistent data contracts across application boundaries.
+
+| Engineering metric | Result |
+| :--- | :--- |
+| Concurrent users per room | **50+** |
+| Snapshot query latency | **Under 50 ms** |
+| Shared type contracts | **40+** |
+| Communication protocol | WebSockets |
+
+**Technical stack**
+
+`TypeScript` · `Next.js` · `Node.js` · `WebSockets` ·
+`PostgreSQL` · `Canvas API` · `Turborepo`
+
+**[Explore Repository ↗](https://github.com/BinaryBrilliance8/Excalidraw-Style-Real-Time-Collaborative-Whiteboard)**
+
+---
+
+### 02 — [AI Resume ATS & Semantic Analysis Engine](https://github.com/BinaryBrilliance8/AI-Resume-ATS-System)
+
+**Information Retrieval · NLP · Backend Engineering**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/ats-light.svg">
-  <img alt="Document parsing, 384-dimensional MiniLM embeddings, cosine ranking and LLM-assisted analysis. Reported: seven REST endpoints, 5 MB documents." src="assets/ats-dark.svg" width="100%">
+  <img src="assets/ats-dark.svg" alt="Semantic document analysis and ranking pipeline" width="100%">
 </picture>
 
-**Engineering problem:** move beyond keyword matching to structured, context-aware resume evaluation.
+A semantic document analysis platform that evaluates candidate
+profiles against job requirements using contextual embeddings,
+structured information extraction, and LLM-assisted analysis.
 
-- Organized parsing, matching, scoring and reporting into distinct backend modules behind FastAPI.
-- Combined MiniLM embeddings, cosine similarity, spaCy extraction and LLM-assisted skill validation; integrated analysis history and PDF reports.
+**Engineering highlights**
 
-**Implementation scope:** 7 REST endpoints · 5 MB document support · 384-dimensional MiniLM embeddings.
+- Implemented a semantic ranking pipeline using
+  **384-dimensional MiniLM embeddings** and cosine similarity
+  to evaluate candidate-role relevance beyond exact keyword matching.
 
-`Python` · `FastAPI` · `SentenceTransformers` · `spaCy` · `Groq` · `Supabase`
+- Designed modular backend components for document ingestion,
+  information extraction, matching, scoring, and report generation.
 
-### [SnapClass — AI Attendance ↗](https://github.com/BinaryBrilliance8/SnapClass-Ai_Attendance_System)
+- Integrated spaCy-based named entity recognition with
+  LLM-assisted skill analysis to extract structured information
+  from unstructured documents.
+
+- Developed REST API endpoints, persistent analysis history,
+  and downloadable PDF reports through a FastAPI and
+  PostgreSQL-backed architecture.
+
+| Engineering metric | Implementation |
+| :--- | :--- |
+| Embedding dimensionality | **384** |
+| REST API endpoints | **7** |
+| Document size support | **5 MB** |
+| Semantic ranking | Cosine similarity |
+| Embedding model | all-MiniLM-L6-v2 |
+
+**Technical stack**
+
+`Python` · `FastAPI` · `SentenceTransformers` · `spaCy` ·
+`Groq` · `PostgreSQL` · `Supabase`
+
+**[Explore Repository ↗](https://github.com/BinaryBrilliance8/AI-Resume-ATS-System)**
+
+---
+
+### 03 — [SnapClass: Multimodal Biometric Attendance](https://github.com/BinaryBrilliance8/SnapClass-Ai_Attendance_System)
+
+**Applied Machine Learning · Computer Vision · Relational Data Modeling**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snapclass-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/snapclass-light.svg">
-  <img alt="Face and voice capture, biometric verification and Supabase attendance records. Reported: 200+ student cohort, five relational tables, Best Project Award." src="assets/snapclass-dark.svg" width="100%">
+  <img src="assets/snapclass-dark.svg" alt="Multimodal biometric verification and attendance architecture" width="100%">
 </picture>
 
-**Engineering problem:** simplify classroom attendance while providing a fallback when face verification is unavailable.
+A classroom attendance platform combining facial recognition,
+speaker embeddings, and structured attendance management.
 
-- Built student and teacher portals, face-enrollment flows, voice-based verification and teacher review.
-- Modeled students, teachers, subjects, enrollments and attendance records in a relational schema.
+**Engineering highlights**
 
-**Reported project scope:** 200+ student cohort · five relational tables · Best Project Award.
+- Developed separate student and instructor interfaces for
+  biometric enrollment, identity verification, attendance
+  management, and instructor review.
 
-`Python` · `dlib` · `Resemblyzer` · `Streamlit` · `Supabase` &nbsp;·&nbsp; [Project site ↗](https://snap-class-landing-page-alpha.vercel.app/)
+- Integrated facial-encoding models and voice embeddings to
+  provide alternative verification workflows when facial
+  recognition is unavailable.
 
-<sub>* Project metrics and award are self-reported; the diagrams are simplified conceptual flows, not complete architecture specifications.</sub>
+- Designed a normalized relational database schema covering
+  students, instructors, subjects, enrollments, and
+  attendance records.
 
-## 02 / Industry experience
+- Supported multiple enrollment workflows through join codes,
+  invitation links, and QR-based enrollment.
 
-**Software Development Engineer Intern — Blackbucks Education**  
-`May 2026 — Jul 2026` · [Internship certificate ↗](https://drive.google.com/file/d/1YCTJ-v3SCWUBVmkgFTkMXTHglw_J8S7p/view?usp=sharing)
+| Project metric | Result |
+| :--- | :--- |
+| Student cohort | **200+** |
+| Verification modalities | Face and voice |
+| Relational entities | **5** |
+| Enrollment mechanisms | **3** |
+| Recognition | **Best Project Award** |
 
-Worked on **Prescripto**, a healthcare platform built with Node.js, Express, MongoDB and React, reported to handle 5,000+ daily patient records.
+**Technical stack**
 
-- Developed REST APIs and shared frontend state for patient, doctor and admin workflows.
-- Secured **25+ endpoints** using role-based access control and JWT authentication.
-- Introduced Zod request validation to enforce payload contracts during an eight-week development cycle.
+`Python` · `dlib` · `OpenCV` · `Resemblyzer` ·
+`Streamlit` · `PostgreSQL` · `Supabase`
 
-## 03 / Competitive programming
+**[Explore Repository ↗](https://github.com/BinaryBrilliance8/SnapClass-Ai_Attendance_System)**
+&nbsp;·&nbsp;
+**[Project Website ↗](https://snap-class-landing-page-alpha.vercel.app/)**
+
+<sub>Project metrics are self-reported. Architecture illustrations
+represent simplified system components and data flows.</sub>
+
+---
+
+## 03 / Competitive Programming
+
+Algorithmic problem solving is a core part of my engineering practice,
+with an emphasis on correctness, computational complexity,
+and efficient implementation.
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/arena-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/arena-light.svg">
-  <img alt="Rating snapshot: LeetCode 2011 Knight, Codeforces 1556 Specialist, AtCoder 1266 Cyan, CodeChef 1722 3-star. 1,000+ problems and 550+ active days." src="assets/arena-dark.svg" width="100%">
+  <img src="assets/arena-dark.svg" alt="Competitive programming ratings and contest performance" width="100%">
 </picture>
 
-| Platform | Selected contest result |
+### 1,000+ Problems · 550+ Active Days · Global Rank 55
+
+</div>
+
+### Competitive Performance
+
+| Platform | Rating | Division / Title | Best Selected Rank |
+| :--- | ---: | :--- | ---: |
+| [LeetCode](https://leetcode.com/u/BinaryBrilliance/) | **2011** | Knight | **55** |
+| [Codeforces](https://codeforces.com/profile/BinaryBrilliance8) | **1556** | Specialist | **374** |
+| [AtCoder](https://atcoder.jp/users/Bin_Brilliance8) | **1266** | Cyan | **296** |
+| [CodeChef](https://www.codechef.com/users/bin_brilliance) | **1722** | 3-Star | **96** |
+
+### Selected Contest Achievements
+
+| Competition | Global Rank | Performance |
+| :--- | ---: | :--- |
+| LeetCode Weekly 525 | **55** | 4/4 in 22 minutes |
+| LeetCode Weekly 523 | **102** | 4/4 in 24 minutes |
+| LeetCode Weekly 524 | **408** | Global Top 500 |
+| LeetCode Weekly 526 | **413** | Global Top 500 |
+| CodeChef Starters 260 | **96** | Global Top 100 |
+| CodeChef Starters 262 | **380** | Global Top 500 |
+| AtCoder ABC 480 | **296** | Global Top 300 |
+| Codeforces Round 1131 | **374** | Global Top 500 |
+| Codeforces Round 1122 | **403** | Global Top 500 |
+
+**Four consecutive global Top-500 finishes across LeetCode
+Weekly Contests 523–526.**
+
+### Algorithmic Foundations
+
+- Data Structures & Algorithms
+- Dynamic Programming & State Optimization
+- Graph Algorithms & Tree Data Structures
+- Greedy Algorithms & Combinatorial Problem Solving
+- Computational Complexity Analysis
+- Binary Search & Mathematical Algorithms
+
+**[View Combined Competitive Programming Profile ↗](https://codolio.com/profile/BinaryBrilliance8)**
+
+<sub>Ratings and contest results represent a portfolio snapshot.
+Active days refer to algorithmic problem-solving activity.</sub>
+
+---
+
+## 04 / Technical Expertise
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,c,java,py,ts,js,bash&theme=dark" alt="Programming languages" />
+
+`C++` · `C` · `Java` · `Python` · `TypeScript` ·
+`JavaScript` · `SQL` · `Bash`
+
+### Backend Engineering & Application Architecture
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring&theme=dark" alt="Backend engineering" />
+
+`Node.js` · `Express.js` · `FastAPI` · `Spring Boot` ·
+`REST APIs` · `WebSockets` · `JWT` · `RBAC` · `Zod`
+
+### Databases & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,docker,aws,githubactions&theme=dark" alt="Databases and infrastructure" />
+
+`PostgreSQL` · `MongoDB` · `Redis` · `Supabase` ·
+`Docker` · `AWS` · `GitHub Actions` · `Turborepo`
+
+### Frontend & Full-Stack Engineering
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css&theme=dark" alt="Frontend engineering" />
+
+`React` · `Next.js` · `HTML` · `CSS` ·
+`Canvas API` · `Streamlit`
+
+### Applied Machine Learning & Information Retrieval
+
+<img src="https://skillicons.dev/icons?i=pytorch,py,opencv&theme=dark" alt="Applied machine learning" />
+
+`PyTorch` · `Hugging Face` · `SentenceTransformers` ·
+`spaCy` · `OpenCV` · `dlib` · `LangChain` ·
+`Vector Embeddings` · `Semantic Search` · `RAG`
+
+### Computer Science & Engineering Foundations
+
+| Domain | Areas of Focus |
 | :--- | :--- |
-| [LeetCode](https://leetcode.com/u/BinaryBrilliance/) | **Global rank 55** · Weekly 525 · 4/4 in 22 min; rank 102 · Weekly 523 |
-| [Codeforces](https://codeforces.com/profile/BinaryBrilliance8) | **Global rank 374** · Round 1131 (Div. 3); rank 403 · Round 1122 |
-| [AtCoder](https://atcoder.jp/users/Bin_Brilliance8) | **Global rank 296** · ABC 480 |
-| [CodeChef](https://www.codechef.com/users/bin_brilliance) | **Global rank 96** · Starters 260; rank 380 · Starters 262 |
+| Algorithms | Data structures, optimization, complexity analysis |
+| Systems | Operating systems, networking, distributed computing |
+| Software Design | OOP, SOLID principles, design patterns, HLD/LLD |
+| Data Management | Relational modeling, indexing, transactions, caching |
+| Application Security | Authentication, authorization, API validation |
+| Architecture | Event-driven systems, modular services, API contracts |
+| Mathematics | Linear algebra, discrete mathematics, optimization |
 
-[Combined progress on Codolio ↗](https://codolio.com/profile/BinaryBrilliance8)
+---
 
-<sub>Ratings and contest achievements are a portfolio snapshot, not live data. The aggregate problem count and active days refer to competitive programming, not the GitHub streak below.</sub>
+## 05 / Education & Leadership
 
-## 04 / Developer telemetry
+### Kakatiya Institute of Technology & Science, Warangal
 
-The activity behind the work — contributions, collaboration, repository languages and consistency.
+**Bachelor of Technology — Information Technology**  
+2023 – 2027
+
+| Academic achievement | Result |
+| :--- | :--- |
+| Cumulative GPA | **9.30 / 10.00** |
+| Semester batch rank | **1st — IV & VI Semesters** |
+| IV Semester GPA | **9.80 / 10.00** |
+| VI Semester GPA | **9.60 / 10.00** |
+| Project recognition | **Best Project Award — SnapClass** |
+
+**Academic focus:** Algorithms, operating systems,
+computer networks, distributed computing, database systems,
+object-oriented design, and mathematical optimization.
+
+### Technical Leadership
+
+**Student Coordinator — Training & Placement Cell**
+
+- Mentored **150+ students** in algorithmic problem solving,
+  complexity analysis, and technical interview preparation.
+
+- Conducted **25+ mock technical interviews** covering
+  data structures, algorithms, and software design.
+
+**Core Member — Technical Club**
+
+- Led hands-on engineering workshops for **80+ students**
+  across application development, algorithms, and applied AI.
+
+- Supported peer learning through technical discussions,
+  implementation exercises, and project-oriented workshops.
+
+### Additional Computer Science Education
+
+- **HarvardX CS50x** — Introduction to Computer Science
+- **HarvardX CS50AI** — Introduction to Artificial Intelligence with Python
+
+[Academic & Technical Credentials ↗](https://drive.google.com/drive/folders/1PRuR5cP9Lfri0etSg6L-p3t67krs0BEA?usp=sharing)
+
+---
+
+## 06 / Engineering Activity
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://yourinsights.vercel.app/api/insight?username=BinaryBrilliance8&amp;theme=github_dark&amp;profile=false&amp;header=false&amp;summary=true&amp;stats=true&amp;languages=true&amp;streak=true&amp;graph=true">
   <source media="(prefers-color-scheme: light)" srcset="https://yourinsights.vercel.app/api/insight?username=BinaryBrilliance8&amp;theme=github_light&amp;profile=false&amp;header=false&amp;summary=true&amp;stats=true&amp;languages=true&amp;streak=true&amp;graph=true">
-  <img alt="GitHub Insights: contribution calendar, total contributions, commits, pull requests, issues, stars, repository languages, current and longest contribution streak" src="https://yourinsights.vercel.app/api/insight?username=BinaryBrilliance8&amp;theme=github_dark&amp;profile=false&amp;header=false&amp;summary=true&amp;stats=true&amp;languages=true&amp;streak=true&amp;graph=true" width="100%">
+  <img src="https://yourinsights.vercel.app/api/insight?username=BinaryBrilliance8&amp;theme=github_dark&amp;profile=false&amp;header=false&amp;summary=true&amp;stats=true&amp;languages=true&amp;streak=true&amp;graph=true" alt="GitHub engineering activity and contribution history" width="100%">
 </picture>
 
-[Contribution history ↗](https://github.com/BinaryBrilliance8#contribution-graph) &nbsp;·&nbsp; [Repositories ↗](https://github.com/BinaryBrilliance8?tab=repositories) &nbsp;·&nbsp; [Stars ↗](https://github.com/BinaryBrilliance8?tab=stars)
+[Repositories ↗](https://github.com/BinaryBrilliance8?tab=repositories)
+&nbsp;·&nbsp;
+[Contribution History ↗](https://github.com/BinaryBrilliance8#contribution-graph)
+&nbsp;·&nbsp;
+[Starred Projects ↗](https://github.com/BinaryBrilliance8?tab=stars)
 
 </div>
 
-<sub>Live dashboard via [GitHub Insights](https://github.com/nishatrhythm/GitHub-Insights). Values depend on the provider's data access and caching. Repository language distribution is not a measure of proficiency. The contribution streak is distinct from my competitive-programming active days.</sub>
-
-## 05 / Engineering toolkit
-
-**Languages & problem solving**
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,ts,js,bash&amp;theme=dark" alt="C, C++, Java, Python, TypeScript, JavaScript, Bash" />
-
-C · C++ · Java · Python · TypeScript · JavaScript · SQL · Bash
-
-**Application engineering & real-time systems**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,react,nextjs&amp;theme=dark" alt="Node.js, Express, FastAPI, Spring Boot, React, Next.js" />
-
-Node.js · Express · FastAPI · Spring Boot · React · Next.js · WebSockets · REST · Zod
-
-**Data, cloud & infrastructure**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,docker,aws,githubactions&amp;theme=dark" alt="PostgreSQL, MongoDB, Redis, Supabase, Docker, AWS, GitHub Actions" />
-
-PostgreSQL · MongoDB · Redis · Supabase · Docker · AWS · GitHub Actions · Turborepo
-
-**Applied AI & architecture**
-
-<img src="https://skillicons.dev/icons?i=pytorch&amp;theme=dark" alt="PyTorch" />
-
-PyTorch · Hugging Face · SentenceTransformers · spaCy · dlib · LangChain · RAG · System design (HLD/LLD)
-
-## 06 / Beyond code
-
-**Kakatiya Institute of Technology & Science, Warangal** · B.Tech. IT, 2027  
-**Batch rank 1** · **9.30/10 CGPA** · [HarvardX CS50x & CS50AI credentials ↗](https://drive.google.com/drive/folders/1PRuR5cP9Lfri0etSg6L-p3t67krs0BEA?usp=sharing)
-
-- **Training & Placement Cell:** mentored 150+ peers through 25+ mock technical interviews on DSA and system design.
-- **Technical Club:** led hands-on engineering and AI workshops for 80+ students.
+<sub>Dynamic contribution data provided by
+<a href="https://github.com/nishatrhythm/GitHub-Insights">GitHub Insights</a>.
+Repository language distribution reflects repository composition,
+not individual language proficiency.</sub>
 
 ---
 
 <div align="center">
 
-**Think in algorithms. Build in systems. Learn through iteration.**
+### Engineering Philosophy
 
-If you are hiring for software engineering roles or want to discuss a project, I would love to connect.
+**Correctness before optimization.**  
+**Clarity before complexity.**  
+**Evidence before assumptions.**
 
-[Get in touch](mailto:sqa270523@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/syed-qadeer-ahmed/)
+I am interested in engineering problems that demand strong
+computer science fundamentals, thoughtful system design,
+and disciplined implementation.
 
+Open to software engineering opportunities, technical
+collaborations, and discussions on systems and algorithms.
+
+[LinkedIn](https://www.linkedin.com/in/syed-qadeer-ahmed/)
+&nbsp;·&nbsp;
+[Email](mailto:sqa270523@gmail.com)
+&nbsp;·&nbsp;
+[LeetCode](https://leetcode.com/u/BinaryBrilliance/)
+&nbsp;·&nbsp;
+[Codeforces](https://codeforces.com/profile/BinaryBrilliance8)
+&nbsp;·&nbsp;
+[AtCoder](https://atcoder.jp/users/Bin_Brilliance8)
+&nbsp;·&nbsp;
+[CodeChef](https://www.codechef.com/users/bin_brilliance)
+&nbsp;·&nbsp;
+[Codolio](https://codolio.com/profile/BinaryBrilliance8)
+
+**Syed Qadeer Ahmed · Software Engineering · Class of 2027**
 
 </div>
