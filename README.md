@@ -1,4 +1,4 @@
-<!-- SQA / ENGINEERING PORTFOLIO v4. Keeps existing assets/ directory. -->
+<!-- SQA / ENGINEERING PORTFOLIO v4.1. Keeps existing assets/ directory. -->
 <div align="center">
 
 <picture>
@@ -9,7 +9,7 @@
 
 **Backend Systems · Real-Time Infrastructure · Applied AI**
 
-B.Tech. IT ’27, KITSW · **Batch Rank 1** · **9.30/10 CGPA** · Seeking **SDE Internships & 2027 New-Grad Roles**
+B.Tech. IT ’27, KITSW · **Batch Rank 1** · **9.30/10 CGPA** · Open to **SDE Internships & 2027 New-Grad Roles**
 
 [Email](mailto:sqa270523@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/syed-qadeer-ahmed/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/BinaryBrilliance/) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/BinaryBrilliance8) &nbsp;·&nbsp; [AtCoder](https://atcoder.jp/users/Bin_Brilliance8) &nbsp;·&nbsp; [CodeChef](https://www.codechef.com/users/bin_brilliance) &nbsp;·&nbsp; [Codolio](https://codolio.com/profile/BinaryBrilliance8)
 
@@ -31,10 +31,10 @@ I build at the intersection of algorithms and backend systems: low-latency state
   <img alt="Architecture: Canvas client to WebSocket room server to PostgreSQL snapshots" src="assets/whiteboard-dark.svg" width="100%">
 </picture>
 
-Low-latency multi-user canvas synchronization engine with durable session recovery across client disconnects.
+Multi-user canvas synchronization engine with durable session recovery across client disconnects.
 
-- **Architecture:** Split the Next.js canvas client, HTTP API, and WebSocket server across a strict TypeScript **Turborepo** monorepo backed by **40+ shared typed contracts** to prevent cross-service schema drift.
-- **State & Persistence:** Implemented room-scoped incremental delta broadcasting for **50+ concurrent editors per room** and indexed **PostgreSQL** board snapshotting delivering **<50 ms p95** recovery queries.
+- **Architecture:** Split the Next.js canvas client, HTTP API, and WebSocket server across a strict TypeScript **Turborepo** monorepo backed by **40+ shared TypeScript interfaces** to eliminate cross-service schema drift.
+- **State & Persistence:** Implemented room-scoped incremental canvas delta broadcasting for **50 concurrent users per room** and indexed **PostgreSQL** board snapshotting with **sub-50 ms** recovery queries.
 
 `TypeScript` `Next.js` `Node.js` `WebSockets` `PostgreSQL` `Turborepo`
 
@@ -43,13 +43,13 @@ Low-latency multi-user canvas synchronization engine with durable session recove
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/ats-light.svg">
-  <img alt="Architecture: Document parsing, 384-dim MiniLM embeddings, cosine ranking, and LLM verification" src="assets/ats-dark.svg" width="100%">
+  <img alt="Architecture: Document parsing, 384-dim MiniLM embeddings, cosine ranking, and LLM analysis" src="assets/ats-dark.svg" width="100%">
 </picture>
 
-Asynchronous semantic retrieval and candidate evaluation service replacing brittle keyword filters with hybrid vector scoring.
+Semantic retrieval and resume evaluation service replacing brittle keyword matching with structured hybrid scoring.
 
-- **Pipeline:** Decoupled document parsing, **384-dim** `all-MiniLM-L6-v2` cosine ranking, **spaCy NER** extraction, and **Groq LLM** claim verification into non-blocking **FastAPI** services.
-- **Persistence & Scale:** Built structured ingestion, payload validation, and indexed **Supabase PostgreSQL** storage supporting multi-megabyte documents with historical evaluation lookups and PDF exports.
+- **Pipeline:** Separated document parsing, **384-dim** `all-MiniLM-L6-v2` cosine ranking, **spaCy NER** extraction, and **Groq LLM** skill verification into distinct **FastAPI** backend services.
+- **Persistence & Scope:** Built structured ingestion, schema validation, and **Supabase PostgreSQL** storage supporting multi-megabyte documents, evaluation history, and PDF report exports.
 
 `Python` `FastAPI` `SentenceTransformers` `spaCy` `Groq` `PostgreSQL` `Supabase`
 
@@ -61,12 +61,12 @@ Asynchronous semantic retrieval and candidate evaluation service replacing britt
   <img alt="Architecture: Face and voice biometric verification backed by Supabase PostgreSQL" src="assets/snapclass-dark.svg" width="100%">
 </picture>
 
-Dual-portal classroom verification system combining facial recognition with voice-embedding fallback — **Best Project Award**, deployed for **200+ active students**.
+Dual-portal classroom verification system combining facial recognition with voice-based fallback — **Best Project Award**, designed for a **200+ student cohort**.
 
-- **Low-Latency Verification:** Cached **dlib** facial encodings in memory with dynamic enrollment indexing to remove disk I/O stalls during live check-ins.
-- **Reliability & Data Model:** Paired **Resemblyzer** voice verification with QR/link/code fallback paths atop a normalized **PostgreSQL** schema enforcing referential integrity across courses, enrollments, and attendance logs.
+- **Verification & Fallbacks:** Cached **dlib** facial encodings in memory with dynamic enrollment updates to avoid disk I/O stalls, paired with **Resemblyzer** voice verification and QR/link/code enrollment fallbacks.
+- **Data Model:** Modeled students, teachers, subjects, enrollments, and attendance logs in a normalized **PostgreSQL** schema enforcing referential integrity across portals.
 
-`Python` `dlib` `Resemblyzer` `OpenCV` `PostgreSQL` `Supabase` · [Live Demo ↗](https://snap-class-landing-page-alpha.vercel.app/)
+`Python` `dlib` `Resemblyzer` `OpenCV` `Streamlit` `PostgreSQL` `Supabase` · [Project site ↗](https://snap-class-landing-page-alpha.vercel.app/)
 
 ---
 
@@ -74,11 +74,11 @@ Dual-portal classroom verification system combining facial recognition with voic
 
 **Software Development Engineer Intern** — Blackbucks Education (`May 2026 – Jul 2026`)
 
-Core backend and full-stack contributor on **Prescripto**, a clinical healthcare platform processing **5,000+ daily patient records**.
+Full-stack and backend contributor on **Prescripto**, a clinical healthcare platform handling **5,000+ daily patient records**.
 
-- Built REST APIs and indexed **MongoDB** query paths alongside centralized **React** state management for patient, clinician, and admin portals.
-- Enforced tenant and role isolation across **25+ endpoints** using stateless **JWT** authentication and modular **RBAC** middleware.
-- Hardened API write paths against malformed payloads and duplicate mutations using strict **Zod** schema validation and standardized error handling.
+- Built REST APIs and centralized **React** state synchronization over **Node.js**, **Express**, and **MongoDB** for patient, doctor, and admin workflows.
+- Enforced role isolation across **25+ endpoints** using stateless **JWT** authentication and modular **RBAC** middleware.
+- Added strict **Zod** schema validation and structured error handling at the API boundary to enforce request payload contracts.
 
 ---
 
@@ -90,14 +90,16 @@ Core backend and full-stack contributor on **Prescripto**, a clinical healthcare
   <img alt="Competitive programming ratings: LeetCode 2011 Knight, Codeforces 1556 Specialist, AtCoder 1266 Cyan, CodeChef 1722 3-Star" src="assets/arena-dark.svg" width="100%">
 </picture>
 
-**1,000+ algorithmic problems solved** across **550+ active days** — verified across four global judges.
+**1,000+ algorithmic problems solved** across **550+ active days**.
 
-| Platform | Rating / Tier | Peak Contest Finishes |
+| Platform | Rating / Tier | Selected Contest Finishes |
 | :--- | :--- | :--- |
-| **[LeetCode](https://leetcode.com/u/BinaryBrilliance/)** | **2011** · Knight (Top 2.4%) | **Global #55** (Weekly 525, 4/4 in 22m) · **#102** (Weekly 523) · 4$\times$ consecutive Global Top 500 |
+| **[LeetCode](https://leetcode.com/u/BinaryBrilliance/)** | **2011** · Knight (Top 2.4%) | **Global #55** (Weekly 525, 4/4 in 22m) · **#102** (Weekly 523) · 4× consecutive Global Top 500 |
 | **[Codeforces](https://codeforces.com/profile/BinaryBrilliance8)** | **1556** · Specialist | **Global #374** (Round 1131, Div. 3) · **#403** (Round 1122) |
 | **[AtCoder](https://atcoder.jp/users/Bin_Brilliance8)** | **1266** · Cyan | **Global #296** (ABC 480) |
-| **[CodeChef](https://www.codechef.com/users/bin_brilliance)** | **1722** · 3$\star$ | **Global #96** (Starters 260) · **#380** (Starters 262) |
+| **[CodeChef](https://www.codechef.com/users/bin_brilliance)** | **1722** · 3★ | **Global #96** (Starters 260) · **#380** (Starters 262) |
+
+[Combined progress on Codolio ↗](https://codolio.com/profile/BinaryBrilliance8)
 
 ---
 
@@ -129,7 +131,7 @@ Core backend and full-stack contributor on **Prescripto**, a clinical healthcare
 ## Background
 
 - **Education:** B.Tech. in Information Technology, Kakatiya Institute of Technology & Science, Warangal (2023–2027) — **Batch Rank 1**, **9.30/10 CGPA** (9.8 Sem IV, 9.6 Sem VI).
-- **Mentorship:** Student Coordinator, Training & Placement Cell — ran **25+ mock interviews** on DSA and system design for **150+ peers**; led backend and AI workshops for **80+ students**.
+- **Mentorship:** Student Coordinator, Training & Placement Cell — conducted **25+ mock interviews** on DSA and system design for **150+ peers**; led backend and AI workshops for **80+ students**.
 
 <div align="center">
 
