@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="195" viewBox="0 0 880 195" fill="none" role="img" aria-label="Competitive Telemetry: LeetCode 2011 Knight, Codeforces 1556 Specialist, CodeChef 1722 3-Star, AtCoder 1266 Cyan">
+  <rect width="880" height="195" rx="14" fill="#0B0D10"/>
+  <rect width="880" height="195" rx="14" stroke="#21262E" stroke-width="1"/>
+  <line x1="16" y1="0.75" x2="864" y2="0.75" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#9CA3AF">COMPETITIVE TELEMETRY</text>
+  <text x="856" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#6B7280">550+ ACTIVE DAYS</text>
+
+  <!-- 4 Monochrome Columns -->
+  <g transform="translate(24, 46)">
+    <rect width="198" height="92" rx="9" fill="#111419" stroke="#21262E"/>
+    <rect x="14" y="0" width="38" height="2" rx="1" fill="#F5B82E"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">LEETCODE</text>
+    <text x="16" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.8" fill="#F4F5F7">2011</text>
+    <text x="16" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#F5B82E">Knight (Top 2.4%)</text>
+  </g>
+
+  <g transform="translate(235, 46)">
+    <rect width="198" height="92" rx="9" fill="#111419" stroke="#21262E"/>
+    <rect x="14" y="0" width="38" height="2" rx="1" fill="#F5B82E" fill-opacity="0.7"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">CODEFORCES</text>
+    <text x="16" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.8" fill="#F4F5F7">1556</text>
+    <text x="16" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">Specialist</text>
+  </g>
+
+  <g transform="translate(446, 46)">
+    <rect width="198" height="92" rx="9" fill="#111419" stroke="#21262E"/>
+    <rect x="14" y="0" width="38" height="2" rx="1" fill="#F5B82E" fill-opacity="0.7"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">CODECHEF</text>
+    <text x="16" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.8" fill="#F4F5F7">1722</text>
+    <text x="16" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">3★</text>
+  </g>
+
+  <g transform="translate(657, 46)">
+    <rect width="199" height="92" rx="9" fill="#111419" stroke="#21262E"/>
+    <rect x="14" y="0" width="38" height="2" rx="1" fill="#F5B82E" fill-opacity="0.5"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">ATCODER</text>
+    <text x="16" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.8" fill="#F4F5F7">1266</text>
+    <text x="16" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">Cyan</text>
+  </g>
+
+  <!-- Verified Peak Finishes Strip -->
+  <line x1="24" y1="154" x2="856" y2="154" stroke="#21262E" stroke-width="1"/>
+  <text x="440" y="176" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">Global #55 LC W525  ·  #374 CF R1131  ·  #96 CC S260  ·  #296 ABC 480  ·  <tspan fill="#F5B82E">1,000+ Solved</tspan></text>
+</svg>
