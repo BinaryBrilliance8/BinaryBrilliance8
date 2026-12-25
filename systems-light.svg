@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Seven Flagship Systems Architecture Map">
+  <rect width="1200" height="300" rx="16" fill="#FAF9F7"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.25" stroke="#111318" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <text x="40" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#B45309">ARCHITECTURE MAP  ·  VERIFIED PROOFS ONLY</text>
+  <text x="1160" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#6B7280">NO UNVERIFIED CLAIMS</text>
+
+  <text x="40" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#525866">01 · AI &amp; LLM INFRASTRUCTURE</text>
+  <g transform="translate(40, 86)">
+    <rect width="352" height="58" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.5"/>
+    <text x="16" y="25" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#111318">ModelGate</text>
+    <text x="336" y="25" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#B45309">239.94 req/s ✓</text>
+    <text x="16" y="45" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">Redis Lua · 138ms p99 · RRF R@5 .60→.70</text>
+  </g>
+  <g transform="translate(40, 156)">
+    <rect width="352" height="58" rx="10" fill="#FFFFFF" stroke="#111318" stroke-opacity="0.12"/>
+    <text x="16" y="25" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#111318">AgentForge</text>
+    <text x="336" y="25" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#525866">18 tests ✓</text>
+    <text x="16" y="45" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B7280">No-net Docker · Harness pass@3 0.990</text>
+  </g>
+  <g transform="translate(40, 226)">
+    <rect width="352" height="54" rx="10" fill="#FFFFFF" stroke="#111318" stroke-opacity="0.12"/>
+    <text x="16" y="23" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#111318">QuantBench</text>
+    <text x="336" y="23" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#525866">33 runs ✓</text>
+    <text x="16" y="42" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B7280">PyTorch PTQ + SVD · Pythia-70M · 17 tests</text>
+  </g>
+
+  <text x="424" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#525866">02 · DISTRIBUTED CORE &amp; FINTECH</text>
+  <g transform="translate(424, 86)">
+    <rect width="352" height="88" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.5"/>
+    <text x="16" y="28" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#111318">FlowForge</text>
+    <text x="336" y="28" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#B45309">500/500 ✓</text>
+    <text x="16" y="50" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">Outbox TX → Kafka → Fenced Workers</text>
+    <text x="16" y="69" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B7280">0 SIGKILL duplicates · 10.8s recovery</text>
+  </g>
+  <g transform="translate(424, 190)">
+    <rect width="352" height="90" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.38"/>
+    <text x="16" y="28" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#111318">LedgerCore</text>
+    <text x="336" y="28" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#B45309">0 drift ✓</text>
+    <text x="16" y="50" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">Double-Entry PG · WAL Matcher · Risk ML</text>
+    <text x="16" y="69" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B7280">1k racing tx · 50k-order SHA-256 replay</text>
+  </g>
+
+  <text x="808" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#525866">03 · PLATFORM, SRE &amp; REAL-TIME</text>
+  <g transform="translate(808, 86)">
+    <rect width="352" height="88" rx="10" fill="#FFFFFF" stroke="#111318" stroke-opacity="0.12"/>
+    <text x="16" y="28" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#111318">CanaryOps</text>
+    <text x="336" y="28" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#525866">9 tests ✓</text>
+    <text x="16" y="50" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">kind K8s v1.34 · Argo CD &amp; Rollouts</text>
+    <text x="16" y="69" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B7280">PromQL SLO gates · auto-abort rollback</text>
+  </g>
+  <g transform="translate(808, 190)">
+    <rect width="352" height="90" rx="10" fill="#FFFFFF" stroke="#111318" stroke-opacity="0.12"/>
+    <text x="16" y="28" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#111318">PeerRun</text>
+    <text x="336" y="28" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#525866">2× WS CRDT</text>
+    <text x="16" y="50" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">Yjs + Redis Pub/Sub + Ordered PG</text>
+    <text x="16" y="69" font-family="ui-monospace, monospace" font-size="10.5" fill="#6B7280">Hardened Docker: no-net · 128MiB · 5s</text>
+  </g>
+
+  <path d="M392 115 L424 115" stroke="#B45309" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M776 130 L808 130" stroke="#111318" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M776 235 L808 235" stroke="#111318" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="3 3"/>
+</svg>

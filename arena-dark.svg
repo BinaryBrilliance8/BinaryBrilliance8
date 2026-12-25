@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" fill="none" role="img" aria-label="Competitive Programming Ratings Arena">
+  <rect width="1200" height="224" rx="16" fill="#07080A"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="222.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <text x="40" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#F5B82E">COMPETITIVE PROGRAMMING  ·  1,000+ SOLVED  ·  550+ ACTIVE DAYS</text>
+
+  <!-- LeetCode -->
+  <g transform="translate(40, 58)">
+    <rect width="265" height="132" rx="12" fill="#0D0F12" stroke="#F5B82E" stroke-opacity="0.45"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#F5B82E">LEETCODE · KNIGHT</text>
+    <text x="18" y="68" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#F5F5F7">2011</text>
+    <text x="247" y="64" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#A1A6B3">TOP 2.4%</text>
+    <rect x="18" y="88" width="229" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.08"/>
+    <rect x="18" y="88" width="106" height="4" rx="2" fill="#F5B82E"/>
+    <text x="18" y="114" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A6B3">Peak #55 · #102 · 4× Top 500</text>
+  </g>
+
+  <!-- Codeforces -->
+  <g transform="translate(325, 58)">
+    <rect width="265" height="132" rx="12" fill="#0D0F12" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#A1A6B3">CODEFORCES · SPECIALIST</text>
+    <text x="18" y="68" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#F5F5F7">1556</text>
+    <text x="247" y="64" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#F5B82E">+44 → EXP</text>
+    <rect x="18" y="88" width="229" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.08"/>
+    <rect x="18" y="88" width="179" height="4" rx="2" fill="#F5B82E"/>
+    <text x="18" y="114" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A6B3">Global #374 (R1131) · #403</text>
+  </g>
+
+  <!-- CodeChef -->
+  <g transform="translate(610, 58)">
+    <rect width="265" height="132" rx="12" fill="#0D0F12" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#A1A6B3">CODECHEF · 3-STAR</text>
+    <text x="18" y="68" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#F5F5F7">1722</text>
+    <text x="247" y="64" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#717786">+78 → 4★</text>
+    <rect x="18" y="88" width="229" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.08"/>
+    <rect x="18" y="88" width="140" height="4" rx="2" fill="#F5F5F7"/>
+    <text x="18" y="114" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A6B3">Global #96 (S260) · #380</text>
+  </g>
+
+  <!-- AtCoder -->
+  <g transform="translate(895, 58)">
+    <rect width="265" height="132" rx="12" fill="#0D0F12" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#A1A6B3">ATCODER · CYAN</text>
+    <text x="18" y="68" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#F5F5F7">1266</text>
+    <text x="247" y="64" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#717786">ABC 480</text>
+    <rect x="18" y="88" width="229" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.08"/>
+    <rect x="18" y="88" width="38" height="4" rx="2" fill="#A1A6B3"/>
+    <text x="18" y="114" font-family="ui-monospace, monospace" font-size="10.5" fill="#A1A6B3">Global #296 (ABC 480)</text>
+  </g>
+</svg>

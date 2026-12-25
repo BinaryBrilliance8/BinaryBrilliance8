@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" fill="none" role="img" aria-label="Competitive Programming Ratings Arena">
+  <rect width="1200" height="224" rx="16" fill="#FAF9F7"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="222.5" rx="15.25" stroke="#111318" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <text x="40" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#B45309">COMPETITIVE PROGRAMMING  ·  1,000+ SOLVED  ·  550+ ACTIVE DAYS</text>
+
+  <g transform="translate(40, 58)">
+    <rect width="265" height="132" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.5"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#B45309">LEETCODE · KNIGHT</text>
+    <text x="18" y="68" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#111318">2011</text>
+    <text x="247" y="64" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#525866">TOP 2.4%</text>
+    <rect x="18" y="88" width="229" height="4" rx="2" fill="#111318" fill-opacity="0.08"/>
+    <rect x="18" y="88" width="106" height="4" rx="2" fill="#B45309"/>
+    <text x="18" y="114" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">Peak #55 · #102 · 4× Top 500</text>
+  </g>
+
+  <g transform="translate(325, 58)">
+    <rect width="265" height="132" rx="12" fill="#FFFFFF" stroke="#111318" stroke-opacity="0.12"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#525866">CODEFORCES · SPECIALIST</text>
+    <text x="18" y="68" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#111318">1556</text>
+    <text x="247" y="64" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#B45309">+44 → EXP</text>
+    <rect x="18" y="88" width="229" height="4" rx="2" fill="#111318" fill-opacity="0.08"/>
+    <rect x="18" y="88" width="179" height="4" rx="2" fill="#B45309"/>
+    <text x="18" y="114" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">Global #374 (R1131) · #403</text>
+  </g>
+
+  <g transform="translate(610, 58)">
+    <rect width="265" height="132" rx="12" fill="#FFFFFF" stroke="#111318" stroke-opacity="0.12"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#525866">CODECHEF · 3-STAR</text>
+    <text x="18" y="68" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#111318">1722</text>
+    <text x="247" y="64" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#6B7280">+78 → 4★</text>
+    <rect x="18" y="88" width="229" height="4" rx="2" fill="#111318" fill-opacity="0.08"/>
+    <rect x="18" y="88" width="140" height="4" rx="2" fill="#111318"/>
+    <text x="18" y="114" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">Global #96 (S260) · #380</text>
+  </g>
+
+  <g transform="translate(895, 58)">
+    <rect width="265" height="132" rx="12" fill="#FFFFFF" stroke="#111318" stroke-opacity="0.12"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#525866">ATCODER · CYAN</text>
+    <text x="18" y="68" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#111318">1266</text>
+    <text x="247" y="64" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#6B7280">ABC 480</text>
+    <rect x="18" y="88" width="229" height="4" rx="2" fill="#111318" fill-opacity="0.08"/>
+    <rect x="18" y="88" width="38" height="4" rx="2" fill="#525866"/>
+    <text x="18" y="114" font-family="ui-monospace, monospace" font-size="10.5" fill="#4B5563">Global #296 (ABC 480)</text>
+  </g>
+</svg>

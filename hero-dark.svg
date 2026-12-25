@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none" role="img" aria-label="Syed Qadeer Ahmed — Systems, Distributed Backend, and Applied AI">
+  <defs>
+    <radialGradient id="spot" cx="82%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#F5B82E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07080A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="310" rx="16" fill="#07080A"/>
+  <rect width="1200" height="310" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="310" rx="16" fill="url(#spot)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="16" y1="1.5" x2="1184" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Geometric Brand Mark -->
+  <g transform="translate(56, 48)">
+    <rect width="34" height="34" rx="9" fill="#0D0F12" stroke="#F5B82E" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M17 9.5a7.5 7.5 0 1 0 5.3 12.8L25.5 25.5" stroke="#F5B82E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="25.5" cy="25.5" r="1.9" fill="#F5B82E"/>
+  </g>
+  <text x="104" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.2" fill="#A1A6B3">BINARYBRILLIANCE8  ·  2027 NEW GRAD</text>
+  <circle cx="1102" cy="65" r="3.5" fill="#F5B82E"/>
+  <text x="1114" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#F5B82E">OPEN</text>
+
+  <!-- Main Editorial Headline -->
+  <text x="56" y="142" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.6" fill="#F5F5F7">Syed Qadeer Ahmed</text>
+  <text x="56" y="182" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="-0.2" fill="#A1A6B3">Systems, Distributed Backend &amp; Applied AI — built to survive <tspan font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" fill="#F5B82E">chaos &amp; benchmarks.</tspan></text>
+
+  <!-- Subtle Hairline Divider -->
+  <line x1="56" y1="214" x2="1144" y2="214" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- 4-Column Metric Rail -->
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="252" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#F5F5F7">2011</text>
+    <text x="56" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#F5B82E">LEETCODE KNIGHT · TOP 2.4%</text>
+
+    <line x1="322" y1="232" x2="322" y2="280" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="348" y="252" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#F5F5F7">1556</text>
+    <text x="348" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#A1A6B3">CODEFORCES · +44 TO EXPERT</text>
+
+    <line x1="616" y1="232" x2="616" y2="280" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="642" y="252" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#F5F5F7">9.28<tspan font-size="17" fill="#717786">/10</tspan></text>
+    <text x="642" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#A1A6B3">KITSW IT · BATCH RANK 1</text>
+
+    <line x1="896" y1="232" x2="896" y2="280" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="922" y="252" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#F5F5F7">7</text>
+    <text x="922" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#A1A6B3">AUDITED FLAGSHIP SYSTEMS</text>
+  </g>
+</svg>

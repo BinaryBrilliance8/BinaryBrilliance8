@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none" role="img" aria-label="Syed Qadeer Ahmed — Systems, Distributed Backend, and Applied AI">
+  <defs>
+    <radialGradient id="spotL" cx="82%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FAF9F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#111318" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="310" rx="16" fill="#FAF9F7"/>
+  <rect width="1200" height="310" rx="16" fill="url(#gridL)"/>
+  <rect width="1200" height="310" rx="16" fill="url(#spotL)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="15.25" stroke="#111318" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <g transform="translate(56, 48)">
+    <rect width="34" height="34" rx="9" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.6" stroke-width="1.5"/>
+    <path d="M17 9.5a7.5 7.5 0 1 0 5.3 12.8L25.5 25.5" stroke="#B45309" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="25.5" cy="25.5" r="1.9" fill="#B45309"/>
+  </g>
+  <text x="104" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.2" fill="#525866">BINARYBRILLIANCE8  ·  2027 NEW GRAD</text>
+  <circle cx="1102" cy="65" r="3.5" fill="#B45309"/>
+  <text x="1114" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#B45309">OPEN</text>
+
+  <text x="56" y="142" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.6" fill="#111318">Syed Qadeer Ahmed</text>
+  <text x="56" y="182" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="-0.2" fill="#4B5563">Systems, Distributed Backend &amp; Applied AI — built to survive <tspan font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" fill="#B45309">chaos &amp; benchmarks.</tspan></text>
+
+  <line x1="56" y1="214" x2="1144" y2="214" stroke="#111318" stroke-opacity="0.10" stroke-width="1"/>
+
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="252" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#111318">2011</text>
+    <text x="56" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#B45309">LEETCODE KNIGHT · TOP 2.4%</text>
+
+    <line x1="322" y1="232" x2="322" y2="280" stroke="#111318" stroke-opacity="0.10"/>
+    <text x="348" y="252" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#111318">1556</text>
+    <text x="348" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#525866">CODEFORCES · +44 TO EXPERT</text>
+
+    <line x1="616" y1="232" x2="616" y2="280" stroke="#111318" stroke-opacity="0.10"/>
+    <text x="642" y="252" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#111318">9.28<tspan font-size="17" fill="#6B7280">/10</tspan></text>
+    <text x="642" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#525866">KITSW IT · BATCH RANK 1</text>
+
+    <line x1="896" y1="232" x2="896" y2="280" stroke="#111318" stroke-opacity="0.10"/>
+    <text x="922" y="252" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#111318">7</text>
+    <text x="922" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#525866">AUDITED FLAGSHIP SYSTEMS</text>
+  </g>
+</svg>
